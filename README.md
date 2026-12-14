@@ -39,6 +39,7 @@ An end-to-end (E2E) UI test automation project for the Swag Labs [SauceDemo](htt
 - **Runtime:** Node.js
 - **Package Manager:** npm
 - **Version Control:** Git and GitHub
+- **CI:** GitHub Actions (tests run on every push)
 
 ---
 
